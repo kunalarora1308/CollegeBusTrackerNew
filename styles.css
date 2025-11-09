@@ -1,0 +1,128 @@
+﻿/* ---------------- GENERAL ---------------- */
+html, body {
+    margin:0;
+    padding:0;
+    height:100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg,#ff0000,#ff6347,#ffffff,#ffa500,#ff69b4);
+    color:#fff;
+}
+
+/* ---------------- HOME PAGE ---------------- */
+.home-container {
+    text-align:center;
+    padding:50px;
+}
+.home-container h1 {
+    font-size:3em;
+    margin-bottom:50px;
+    background-color: rgba(0,0,0,0.8); /* black background box */
+    display:inline-block;
+    padding:20px 40px;
+    border-radius:15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+.home-container button {
+    padding:15px 30px;
+    margin:15px;
+    font-size:18px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    background: linear-gradient(45deg,#ff4500,#ff6347,#ffd700);
+    color:#001f3f;
+    font-weight:600;
+    transition:0.3s;
+}
+.home-container button:hover {
+    transform:scale(1.05);
+    background: linear-gradient(45deg,#ffd700,#ff6347,#ff4500);
+}
+
+/* ---------------- MAP + SIDEBAR ---------------- */
+#map {
+    width:75%;
+    height:100vh;
+    float:left;
+}
+#info-box {
+    width:25%;
+    height:100vh;
+    float:right;
+    background: rgba(0,31,63,0.85);
+    padding:20px;
+    box-sizing:border-box;
+    overflow-y:auto;
+    box-shadow: -5px 0 15px rgba(0,0,0,0.4);
+}
+#info-box button {
+    display:block;
+    width:100%;
+    padding:12px;
+    margin-bottom:12px;
+    font-size:16px;
+    font-weight:600;
+    border:none;
+    border-radius:10px;
+    background: linear-gradient(45deg,#ff4500,#ff6347,#ffd700);
+    color:#001f3f;
+    cursor:pointer;
+    transition: all 0.3s ease;
+}
+#info-box button:hover {
+    background: linear-gradient(45deg,#ffd700,#ff6347,#ff4500);
+    transform:scale(1.05);
+}
+
+/* ---------------- TURN-BY-TURN BOX ---------------- */
+.leaflet-routing-container {
+    background: rgba(0,31,63,0.95) !important;
+    color: #ffd700 !important;
+    border-radius:12px !important;
+    font-weight:600;
+    box-shadow:0 8px 30px rgba(0,0,0,0.6);
+    padding:10px;
+    max-height:80vh;
+    overflow-y:auto;
+}
+.leaflet-routing-instruction-left::before { content:"⬅️ "; font-weight:bold; }
+.leaflet-routing-instruction-right::before { content:"➡️ "; font-weight:bold; }
+.leaflet-routing-instruction-straight::before { content:"⬆️ "; font-weight:bold; }
+
+/* ---------------- ADD ROUTE PAGE ---------------- */
+#add-route-form label {
+    display:block;
+    margin-top:15px;
+    color:#000000;  /* black text for labels */
+    font-weight:600;
+}
+#add-route-form input {
+    width: 90%;
+    padding:8px;
+    margin-top:5px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    font-size:16px;
+}
+#add-route-form button {
+    margin-top:20px;
+    padding:12px 25px;
+    font-size:16px;
+    font-weight:600;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    background: linear-gradient(45deg,#ff4500,#ff6347,#ffd700);
+    color:#001f3f;
+    transition:0.3s;
+}
+#add-route-form button:hover {
+    transform:scale(1.05);
+    background: linear-gradient(45deg,#ffd700,#ff6347,#ff4500);
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media screen and (max-width:768px){
+    #map, #info-box { width:100%; float:none; height:auto; }
+    #info-box { margin-top:20px; }
+}
